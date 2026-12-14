@@ -1,0 +1,6 @@
+triangle;3.0;4.0;5.0
+triangle;5.0;5.0;6.0
+circle;1.0
+circle;2.5
+rhombus;6.0;8.0
+rhombus;10.0;4.0
